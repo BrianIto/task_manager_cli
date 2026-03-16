@@ -6,7 +6,7 @@ This is made using Oriented Object Programming in Classes and using a JSON file 
 
 This is made because I am always on my terminal so I can track stuff easily without leaving the terminal.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.youtube.com/watch?v=uGXOhuTf69o)
 
 # Development Environment
 
